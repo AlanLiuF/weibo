@@ -1,0 +1,29 @@
+{
+  "user_id_list": "userid_list.txt",
+  "filter": 0,
+  "since_date": "2015-01-01",
+  "end_date": "2015-01-10",
+  "random_wait_pages": [
+    1,
+    5
+  ],
+  "random_wait_seconds": [
+    6,
+    10
+  ],
+  "global_wait": [
+    [
+      1000,
+      3600
+    ],
+    [
+      500,
+      2000
+    ]
+  ],
+  "write_mode": [
+    "csv"
+  ],
+  "pic_download": 0,
+  "video_download": 0
+}
